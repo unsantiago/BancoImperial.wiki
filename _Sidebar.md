@@ -7,4 +7,7 @@ Análisis
 
 Diseño UML de la solución
 
-* [Diagrama de Componentes](DiseñoUMLdelasolución)
+* [Diagrama de flujo](DiagramaFlujoSistema)
+* [Diagrama de flujo](DiagramaFlujoSistema)
+* [Diagrama de flujo](DiagramaFlujoSistema)
+* [Diagrama de flujo](DiagramaFlujoSistema)
