@@ -7,7 +7,7 @@
 | **Nombre del requerimiento** | Consulta de movimientos |
 | **Descripción del requerimiento** | Permite a un cliente consultar las compras realizadas con su(s) tarjeta(s) de crédito. |
 | **Entradas** | - Número de tarjeta de crédito. <br> - Identificación del cliente. <br> - Fecha desde (opcional). <br> - Fecha hasta (opcional). |
-| **Salidas** | - Lista de compras realizadas. |
+| **Salidas** | Lista de compras realizadas: <br> - Fecha y hora de la transacción <br> - Valor <br> - Clase de movimiento <br> - Establecimiento <br> - Terminal |
 | **Transacciones** | 1. El cliente envía una solicitud al servidor con su identificación y número de tarjeta. <br> 2. El servidor consulta la base de datos y devuelve los movimientos asociados a la tarjeta. |
 | **Requerimiento NO funcional** | La consulta debe realizarse en menos de 2 segundos. |
 | **Prioridad del requerimiento** | Alta |
