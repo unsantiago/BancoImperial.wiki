@@ -1,1 +1,1 @@
-![Diagrama de flujo 1](https://github.com/user-attachments/assets/d02dd7b0-620e-4d83-999e-2abbb67dcf2e)
+![Diagrama de flujo](https://github.com/user-attachments/assets/bb694fb4-f70c-425f-b2af-d5af1d2e4c59)
