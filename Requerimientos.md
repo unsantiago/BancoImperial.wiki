@@ -59,7 +59,7 @@
 ### **RF-05 - Implementación de balanceador de carga**
 | Campo                     | Descripción |
 |---------------------------|-------------|
-| **Identificación del requerimiento** | RF-03 |
+| **Identificación del requerimiento** | RF-05 |
 | **Nombre del requerimiento** | Implementación de balanceador de carga |
 | **Descripción del requerimiento** | Permite distribuir las solicitudes de los clientes entre múltiples servidores, asegurando disponibilidad y optimización del procesamiento. |
 | **Entradas** | - Peticiones de consulta de movimientos, consulta de cupo, compra y pago. |
