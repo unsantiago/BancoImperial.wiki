@@ -53,3 +53,18 @@
 | **Transacciones** | 1. El cliente intenta conectarse al servidor. <br> 2. Si la conexión falla, espera unos segundos y vuelve a intentarlo. <br> 3. Se repite hasta un máximo de 3 intentos. <br> 4. Si después de los intentos no se logra la conexión, se muestra un mensaje de error al usuario. |
 | **Requerimiento NO funcional** | El tiempo de espera entre intentos debe ser de 5 segundos para no afectar la experiencia del usuario. |
 | **Prioridad del requerimiento** | Alta |
+
+---
+
+### **RF-05 - Implementación de balanceador de carga**
+| Campo                     | Descripción |
+|---------------------------|-------------|
+| **Identificación del requerimiento** | RF-03 |
+| **Nombre del requerimiento** | Implementación de balanceador de carga |
+| **Descripción del requerimiento** | Permite distribuir las solicitudes de los clientes entre múltiples servidores, asegurando disponibilidad y optimización del procesamiento. |
+| **Entradas** | - Peticiones de consulta de movimientos, consulta de cupo, compra y pago. |
+| **Salidas** | - Respuesta procesada del servidor que atendió la solicitud. |
+| **Transacciones** | 1. El cliente envía una solicitud de servicio (movimientos, cupo, compra o pago). <br> 2. El balanceador de carga recibe la solicitud y determina qué servidor está disponible. <br> 3. Si un servidor está ocupado o caído, redirige la solicitud a otro servidor. <br> 4. El servidor seleccionado procesa la solicitud y envía la respuesta al balanceador. <br> 5. El balanceador reenvía la respuesta al cliente. |
+| **Requerimiento NO funcional** | El balanceo de carga debe distribuir la carga equitativamente entre los servidores. |
+| **Prioridad del requerimiento** | Alta |
+
